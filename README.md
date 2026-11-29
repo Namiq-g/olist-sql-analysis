@@ -65,7 +65,6 @@ The CSV files are not included in this repository. Download them from Kaggle and
 ```
 olist-sql-analysis/
 ├── README.md
-├── .gitignore
 └── sql/
     └── analysis.sql
 ```
