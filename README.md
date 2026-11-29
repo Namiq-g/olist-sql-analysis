@@ -49,12 +49,10 @@ The CSV files are not included in this repository. Download them from Kaggle and
 
 ## Key Findings
 
-> Fill in after reviewing your query results. Example format:
-
-- Revenue trend: (e.g. revenue grew through 2017 and peaked in month X)
-- Top categories: (list the top 3 categories by revenue)
-- Delivery: (late delivery percentage and average delivery days)
-- Customers: (share of revenue from the top 25% of customers)
+- Top categories: health_beauty (about 1.23M), watches_gifts (1.17M) and bed_bath_table (1.02M) generate the most revenue from delivered orders.
+- Delivery: 6.77% of delivered orders (6,534 out of 96,470) arrived later than the estimated date, and the average delivery time is 12.5 days.
+- Revenue trend: monthly revenue grew from about 112K in January 2017 to over 900K in early 2018, peaking in November 2017 (about 988K), then stayed between 830K and 980K through August 2018.
+- Customers: the top 25% of customers generate 62.5% of revenue, while the bottom 25% generate only 5.1%, so revenue is highly concentrated among a small group of customers.
 
 ## Notes
 
